@@ -1,0 +1,30 @@
+{
+  "components": [
+    {
+      "name": "carbonio-admin-ui",
+      "js_entrypoint": "/static/iris/carbonio-admin-ui/9b76f68e3ffabee287d8978fd5554ec4b702cd80/index.565f7ecb.js",
+      "description": "The Zextras Carbonio web admin",
+      "version": "0.9.36",
+      "commit": "9b76f68e3ffabee287d8978fd5554ec4b702cd80",
+      "priority": -1,
+      "type": "shell",
+      "attrKey": "",
+      "icon": "CubeOutline",
+      "display": "Admin Shell",
+      "sentryDsn": ""
+    },
+    {
+      "name": "carbonio-admin-console-ui",
+      "js_entrypoint": "/static/iris/carbonio-admin-console-ui/305e938cefd361c32d31fc078058ce48596d6362/app.4c15c819488cfa9ba915.js",
+      "description": "Admin module for Zextras Carbonio",
+      "version": "0.10.9",
+      "commit": "305e938cefd361c32d31fc078058ce48596d6362",
+      "priority": 3,
+      "type": "carbonioAdmin",
+      "attrKey": "",
+      "icon": "List",
+      "display": "Manage",
+      "sentryDsn": ""
+    }
+  ]
+}

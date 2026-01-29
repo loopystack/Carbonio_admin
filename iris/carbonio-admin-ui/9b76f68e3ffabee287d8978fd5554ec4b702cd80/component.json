@@ -1,0 +1,13 @@
+{
+	"name": "carbonio-admin-ui",
+	"js_entrypoint": "/static/iris/carbonio-admin-ui/9b76f68e3ffabee287d8978fd5554ec4b702cd80/index.565f7ecb.js",
+	"description": "The Zextras Carbonio web admin",
+	"version": "0.9.36",
+	"commit": "9b76f68e3ffabee287d8978fd5554ec4b702cd80",
+	"priority": -1,
+	"type": "shell",
+	"attrKey": "",
+	"icon": "CubeOutline",
+	"display": "Admin Shell",
+	"sentryDsn": ""
+}
